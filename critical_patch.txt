@@ -1,0 +1,5 @@
+# Critical Hotfix Details
+part1_of_flag = "cherry_pick_was_my_hero"
+part2_of_flag = "i_found_this_part_too"
+part3_of_flag = "and_a_good_story_is_3_layers_deep"
+# The developer added these parts in a rush and forgot to merge the branch.
